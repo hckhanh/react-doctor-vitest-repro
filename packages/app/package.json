@@ -1,0 +1,17 @@
+{
+  "name": "app",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "vp test"
+  },
+  "devDependencies": {
+    "@cloudflare/vitest-pool-workers": "0.16.11",
+    "@cloudflare/workers-types": "catalog:cloudflare",
+    "@vitest/coverage-istanbul": "catalog:viteplus",
+    "vite-plus": "catalog:viteplus",
+    "vitest": "catalog:viteplus",
+    "wrangler": "catalog:cloudflare"
+  }
+}

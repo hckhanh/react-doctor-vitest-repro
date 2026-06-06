@@ -1,0 +1,21 @@
+{
+  "name": "react-doctor-vitest-repro",
+  "version": "0.0.0",
+  "private": true,
+  "description": "Minimal pnpm + Vite+ repro for react-doctor splitting vitest singletons",
+  "type": "module",
+  "scripts": {
+    "test": "vp run app#test",
+    "test:broken": "vp run app#test",
+    "why:vitest": "pnpm why @voidzero-dev/vite-plus-test"
+  },
+  "devDependencies": {
+    "react-doctor": "0.3.0",
+    "vite-plus": "catalog:viteplus"
+  },
+  "overrides": {
+    "vite": "catalog:viteplus",
+    "vitest": "catalog:viteplus"
+  },
+  "packageManager": "pnpm@11.2.2"
+}
